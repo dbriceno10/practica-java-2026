@@ -1,0 +1,14 @@
+# *.out
+*.exe
+index
+
+.vscode
+
+# Ignorar .Zone.Identifier para WSL
+*Zone.Identifier
+
+# Test IA
+/ia
+
+# Carpeta out Java
+/out
