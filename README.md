@@ -3,9 +3,6 @@
 ## Requisitos
 - JDK instalado (recomendado: OpenJDK 11 o 17).
 - PATH con `java` y `javac`.
-- Permiso de escritura sobre `inventario.txt` si el programa lo modifica.
-- Desde la raíz del proyecto: `/home/daniel/work/ucv/inge/practica-java`.
-
 ---
 
 ## Comprobar si Java/JDK están instalados
